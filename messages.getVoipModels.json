@@ -1,0 +1,24 @@
+[
+  {
+    "_": "types.VoipModel",
+    "document": {
+      "_": "types.Document",
+      "access_hash": -1027406093764090816,
+      "attributes": [
+        {
+          "_": "types.DocumentAttributeFilename",
+          "file_name": "opus_dnn_weights.bin"
+        }
+      ],
+      "date": 1795675460,
+      "dc_id": 4,
+      "file_reference": "b'\\x00k\\r\\xa1\\xdc\\xb3\\xad\\x1d\\x0c\\xba\\xc0\\rt\\x1f(\\xf0H2&\\xab)'",
+      "id": 5782683545734488274,
+      "mime_type": "application/octet-stream",
+      "size": 1998208,
+      "thumbs": [],
+      "video_thumbs": []
+    },
+    "version": 1
+  }
+]
