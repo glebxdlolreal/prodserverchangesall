@@ -2356,7 +2356,7 @@
         "key": "ton_usd_rate",
         "value": {
           "_": "types.JsonNumber",
-          "value": 1.0008964826710425
+          "value": 0.9841418125909851
         }
       },
       {
@@ -3381,10 +3381,10 @@
         "key": "news_feed",
         "value": {
           "_": "types.JsonString",
-          "value": "disabled"
+          "value": "premium"
         }
       }
     ]
   },
-  "hash": 201168312
+  "hash": 2123536113
 }
