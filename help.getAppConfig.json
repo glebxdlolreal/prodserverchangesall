@@ -13,6 +13,14 @@
       },
       {
         "_": "types.JsonObjectValue",
+        "key": "sim_bind_diagnostics",
+        "value": {
+          "_": "types.JsonBool",
+          "value": false
+        }
+      },
+      {
+        "_": "types.JsonObjectValue",
         "key": "emojies_animated_zoom",
         "value": {
           "_": "types.JsonNumber",
@@ -2356,7 +2364,7 @@
         "key": "ton_usd_rate",
         "value": {
           "_": "types.JsonNumber",
-          "value": 0.8616519876876514
+          "value": 0.8250556843448836
         }
       },
       {
@@ -3386,5 +3394,5 @@
       }
     ]
   },
-  "hash": 1968141579
+  "hash": -402920254
 }
