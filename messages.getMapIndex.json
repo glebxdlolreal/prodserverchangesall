@@ -1,0 +1,57 @@
+{
+  "_": "types.MapIndex",
+  "glyphs": {
+    "_": "types.Document",
+    "access_hash": -4576866058205231650,
+    "attributes": [
+      {
+        "_": "types.DocumentAttributeFilename",
+        "file_name": "glyphs.zip"
+      }
+    ],
+    "date": 1796728391,
+    "dc_id": 4,
+    "file_reference": "b'\\x00k%\\x93\\xb5~\\xe5\\x85\\xfcuHv\\x84\\x19\\x80\\xa5\\xc7\\x88\\x95\\x999'",
+    "id": 5818668933518992169,
+    "mime_type": "application/octet-stream",
+    "size": 43486502,
+    "thumbs": [],
+    "video_thumbs": []
+  },
+  "index": {
+    "_": "types.Document",
+    "access_hash": 7706971852828067250,
+    "attributes": [
+      {
+        "_": "types.DocumentAttributeFilename",
+        "file_name": "index.bin"
+      }
+    ],
+    "date": 1796728391,
+    "dc_id": 4,
+    "file_reference": "b'\\x00k%\\x93\\xb5\\xa4\\xe5uZ\\xda,\\xed\\xe6\\x1c\\xb5\\xf9\\x17\\xbfj\\x06H'",
+    "id": 5818905706476085305,
+    "mime_type": "application/octet-stream",
+    "size": 24536,
+    "thumbs": [],
+    "video_thumbs": []
+  },
+  "style": {
+    "_": "types.Document",
+    "access_hash": 6230640099902142696,
+    "attributes": [
+      {
+        "_": "types.DocumentAttributeFilename",
+        "file_name": "style.zip"
+      }
+    ],
+    "date": 1796731066,
+    "dc_id": 4,
+    "file_reference": "b'\\x00k%\\x93\\xb5L\\\\Q\\x9a\\\\\\xd3r\\xbbdb\\xfd\\xd1\\x8b\\x90\\xa9\\xcb'",
+    "id": 5818926923614528013,
+    "mime_type": "application/octet-stream",
+    "size": 5879,
+    "thumbs": [],
+    "video_thumbs": []
+  }
+}
