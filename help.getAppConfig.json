@@ -2356,7 +2356,7 @@
         "key": "ton_usd_rate",
         "value": {
           "_": "types.JsonNumber",
-          "value": 0.7654843626251924
+          "value": 0.7513372673057382
         }
       },
       {
@@ -3403,8 +3403,24 @@
           "_": "types.JsonBool",
           "value": false
         }
+      },
+      {
+        "_": "types.JsonObjectValue",
+        "key": "sim_bind_enabled",
+        "value": {
+          "_": "types.JsonBool",
+          "value": false
+        }
+      },
+      {
+        "_": "types.JsonObjectValue",
+        "key": "sim_bind_native",
+        "value": {
+          "_": "types.JsonBool",
+          "value": false
+        }
       }
     ]
   },
-  "hash": 92664250
+  "hash": 240505294
 }
