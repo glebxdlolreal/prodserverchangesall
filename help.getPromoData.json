@@ -1,4 +1,11 @@
 {
-  "_": "types.help.PromoDataEmpty",
-  "expires": 1792517921
+  "_": "types.help.PromoData",
+  "chats": [],
+  "dismissed_suggestions": [],
+  "expires": 1797701820,
+  "pending_suggestions": [
+    "VALIDATE_PHONE_NUMBER"
+  ],
+  "proxy": false,
+  "users": []
 }
