@@ -2356,7 +2356,7 @@
         "key": "ton_usd_rate",
         "value": {
           "_": "types.JsonNumber",
-          "value": 0.7332859423049354
+          "value": 0.7329299566329555
         }
       },
       {
@@ -3237,8 +3237,214 @@
           "_": "types.JsonString",
           "value": "premium"
         }
+      },
+      {
+        "_": "types.JsonObjectValue",
+        "key": "wallet_available",
+        "value": {
+          "_": "types.JsonBool",
+          "value": true
+        }
+      },
+      {
+        "_": "types.JsonObjectValue",
+        "key": "wallet_staking",
+        "value": {
+          "_": "types.JsonBool",
+          "value": true
+        }
+      },
+      {
+        "_": "types.JsonObjectValue",
+        "key": "wallet_transfer_min_nanos",
+        "value": {
+          "_": "types.JsonNumber",
+          "value": 100000000.0
+        }
+      },
+      {
+        "_": "types.JsonObjectValue",
+        "key": "wallet_gasless_min_nanos",
+        "value": {
+          "_": "types.JsonNumber",
+          "value": 100000000.0
+        }
+      },
+      {
+        "_": "types.JsonObjectValue",
+        "key": "wallet_gasless_daily_transfers",
+        "value": {
+          "_": "types.JsonNumber",
+          "value": 5.0
+        }
+      },
+      {
+        "_": "types.JsonObjectValue",
+        "key": "bot_allowed_suffixes",
+        "value": {
+          "_": "types.JsonArray",
+          "value": [
+            {
+              "_": "types.JsonString",
+              "value": "agent"
+            },
+            {
+              "_": "types.JsonString",
+              "value": "ai"
+            },
+            {
+              "_": "types.JsonString",
+              "value": "app"
+            },
+            {
+              "_": "types.JsonString",
+              "value": "game"
+            },
+            {
+              "_": "types.JsonString",
+              "value": "gay"
+            }
+          ]
+        }
+      },
+      {
+        "_": "types.JsonObjectValue",
+        "key": "bot_additional_usernames_limit",
+        "value": {
+          "_": "types.JsonNumber",
+          "value": 2.0
+        }
+      },
+      {
+        "_": "types.JsonObjectValue",
+        "key": "wallet_card_bg_gifts",
+        "value": {
+          "_": "types.JsonArray",
+          "value": [
+            {
+              "_": "types.JsonString",
+              "value": "PlushPepe"
+            },
+            {
+              "_": "types.JsonString",
+              "value": "ResistanceDog"
+            }
+          ]
+        }
+      },
+      {
+        "_": "types.JsonObjectValue",
+        "key": "map_version",
+        "value": {
+          "_": "types.JsonNumber",
+          "value": 20261130.0
+        }
+      },
+      {
+        "_": "types.JsonObjectValue",
+        "key": "round_video_recorder_2_allowed",
+        "value": {
+          "_": "types.JsonBool",
+          "value": false
+        }
+      },
+      {
+        "_": "types.JsonObjectValue",
+        "key": "stargifts_fixed_sale_enabled",
+        "value": {
+          "_": "types.JsonBool",
+          "value": true
+        }
+      },
+      {
+        "_": "types.JsonObjectValue",
+        "key": "onchain_stargift_offers_enabled",
+        "value": {
+          "_": "types.JsonBool",
+          "value": true
+        }
+      },
+      {
+        "_": "types.JsonObjectValue",
+        "key": "speech_to_text",
+        "value": {
+          "_": "types.JsonString",
+          "value": "enabled"
+        }
+      },
+      {
+        "_": "types.JsonObjectValue",
+        "key": "bot_invites_enabled",
+        "value": {
+          "_": "types.JsonBool",
+          "value": true
+        }
+      },
+      {
+        "_": "types.JsonObjectValue",
+        "key": "stargifts_merged_resale_enabled",
+        "value": {
+          "_": "types.JsonBool",
+          "value": true
+        }
+      },
+      {
+        "_": "types.JsonObjectValue",
+        "key": "stargifts_merged_resale_collections_limit",
+        "value": {
+          "_": "types.JsonNumber",
+          "value": 5.0
+        }
+      },
+      {
+        "_": "types.JsonObjectValue",
+        "key": "news_feed",
+        "value": {
+          "_": "types.JsonString",
+          "value": "premium"
+        }
+      },
+      {
+        "_": "types.JsonObjectValue",
+        "key": "feed_translations_mode_nopremium",
+        "value": {
+          "_": "types.JsonBool",
+          "value": false
+        }
+      },
+      {
+        "_": "types.JsonObjectValue",
+        "key": "feed_translations_neighbors_nopremium",
+        "value": {
+          "_": "types.JsonBool",
+          "value": false
+        }
+      },
+      {
+        "_": "types.JsonObjectValue",
+        "key": "sim_bind_diagnostics",
+        "value": {
+          "_": "types.JsonBool",
+          "value": false
+        }
+      },
+      {
+        "_": "types.JsonObjectValue",
+        "key": "sim_bind_enabled",
+        "value": {
+          "_": "types.JsonBool",
+          "value": false
+        }
+      },
+      {
+        "_": "types.JsonObjectValue",
+        "key": "sim_bind_native",
+        "value": {
+          "_": "types.JsonBool",
+          "value": false
+        }
       }
     ]
   },
-  "hash": -653015455
+  "hash": -2048984559
 }
